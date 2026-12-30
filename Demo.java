@@ -3,6 +3,11 @@ class Human
   private String name;
   private int age;
 
+  public Human(){
+    age = 12;
+    name = "John";
+  }
+
   public int setAge (){
     return age;
   }
@@ -19,9 +24,10 @@ class Human
 class Demo {
   public static void main (String args[]){
     Human obj = new Human();
-    obj.getAge(20);
-    obj.getName("Gisa");
+    // obj.getAge(20);
+    // obj.getName("Gisa");
 
     System.out.println(obj.setName()+ " : " + obj.setAge());
+  
   }
 }
