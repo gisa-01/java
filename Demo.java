@@ -1,34 +1,27 @@
-class Mobile
+class Human
 {
-  String brand;
-  int price;
-  static String name;
+  private String name;
+  private int age;
 
-  public void show(){
-    System.out.println(brand + " : " + price + " : " + name );
+  public int setAge (){
+    return age;
   }
-
-  public static void show1(Mobile obj){
-    System.out.println(obj.brand + " : " + obj.price + " : " + name );
+  public void getAge(int age){
+    this.age = age;
+  }
+  public String setName(){
+    return name;
+  }
+  public void getName( String name ){
+    this.name = name;
   }
 }
 class Demo {
   public static void main (String args[]){
-    Mobile obj1 = new Mobile();
-    obj1.brand = "Apple";
-    obj1.price = 1500;
-    Mobile.name = "Iphone 17";
+    Human obj = new Human();
+    obj.getAge(20);
+    obj.getName("Gisa");
 
-    Mobile obj2 = new Mobile();
-    obj2.brand = "Samsung";
-    obj2.price = 1700;
-    Mobile.name = "Iphone Ultra";
-
-    
-    obj1.show();
-    obj2.show();
-
-    Mobile.show1(obj1);
-
+    System.out.println(obj.setName()+ " : " + obj.setAge());
   }
 }
